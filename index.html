@@ -577,6 +577,145 @@
 </div>
 
 <!-- ══════════════════════════════════════════
+     SLIDE 3b — TESORERÍA INTELIGENTE (FLUJO)
+══════════════════════════════════════════ -->
+<div class="slide">
+  <div class="logo-row">
+    <span class="logo-word">Dracma <span style="font-size:8px;font-weight:600;letter-spacing:0.2em;color:var(--off);">INVESTMENTS</span></span>
+    <span class="logo-sep"></span>
+    <span class="logo-tag">Flujo operativo · Cash management</span>
+  </div>
+  <h2>Tesorería <span class="blue">Inteligente</span></h2>
+  <div class="rule"></div>
+  <p class="body" style="font-size:14px;margin-bottom:14px;max-width:880px;">El circuito completo entre tu cuenta corriente, la cuenta comitente Dracma y los productos de inversión. Cada peso operativo puede estar trabajando, pagando proveedores o disponible para retirar — sin fricción.</p>
+
+  <div class="fill" style="display:flex;align-items:center;justify-content:center;">
+    <svg viewBox="0 0 1280 560" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;max-height:560px;font-family:'Inter',sans-serif;">
+      <defs>
+        <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#0A84FF"/>
+        </marker>
+      </defs>
+
+      <!-- ═══ TIER 1: Apertura → Cta Cte → transfer label → Dracma ═══ -->
+
+      <!-- Apertura Cta Comitente -->
+      <rect x="20" y="20" width="180" height="80" rx="14" fill="#0A84FF"/>
+      <text x="110" y="48" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Apertura Cta</text>
+      <text x="110" y="66" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Comitente en</text>
+      <text x="110" y="84" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Dracma SA</text>
+
+      <!-- Dashed arrow → Cuenta Corriente -->
+      <line x1="200" y1="60" x2="290" y2="60" stroke="#0A84FF" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrB)"/>
+
+      <!-- Cuenta Corriente (oval) -->
+      <ellipse cx="370" cy="60" rx="80" ry="38" fill="#242426" stroke="rgba(10,132,255,0.5)" stroke-width="1.5"/>
+      <text x="370" y="55" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">Cuenta</text>
+      <text x="370" y="73" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">Corriente</text>
+
+      <!-- Arrow Cta → Dracma with labels -->
+      <line x1="450" y1="60" x2="700" y2="60" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="575" y="38" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="500" text-anchor="middle">Se transfiere a cuenta Banco</text>
+      <text x="575" y="52" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="500" text-anchor="middle">de Valores - Dracma SA</text>
+      <text x="575" y="84" fill="#FF453A" font-size="10" font-weight="500" font-style="italic" text-anchor="middle" text-decoration="line-through">"0,6% impuesto"</text>
+
+      <!-- Dracma logo box -->
+      <rect x="700" y="20" width="240" height="80" rx="10" fill="#242426" stroke="rgba(10,132,255,0.35)" stroke-width="1"/>
+      <text x="820" y="58" fill="#0A84FF" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1">Dracma</text>
+      <text x="820" y="78" fill="rgba(255,255,255,0.55)" font-size="9" font-weight="600" text-anchor="middle" letter-spacing="3">INVESTMENTS</text>
+
+      <!-- Arrow Dracma ↓ Suscribe FCI -->
+      <line x1="820" y1="100" x2="820" y2="175" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+
+      <!-- ═══ TIER 2: Rescate FCI ←(X días)― Suscribe FCI ═══ -->
+
+      <!-- Suscribe FCI (right) -->
+      <rect x="700" y="180" width="240" height="120" rx="10" fill="#0A84FF"/>
+      <text x="820" y="205" fill="#fff" font-size="14" font-weight="800" text-anchor="middle" text-decoration="underline">Suscribe FCI</text>
+      <text x="715" y="232" fill="#fff" font-size="11" text-anchor="start">• Boleto de Suscripción</text>
+      <text x="725" y="248" fill="#fff" font-size="11" text-anchor="start">/ Rescate FCI.</text>
+      <text x="715" y="268" fill="#fff" font-size="11" text-anchor="start">• Comprobante</text>
+      <text x="725" y="284" fill="#fff" font-size="11" text-anchor="start">Transferencia Bco Valores</text>
+
+      <!-- Arrow Suscribe → Rescate (X días de Renta) -->
+      <line x1="700" y1="240" x2="510" y2="240" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="605" y="232" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="500" text-anchor="middle">X días de Renta</text>
+
+      <!-- Rescate FCI (mid) -->
+      <rect x="290" y="180" width="220" height="120" rx="10" fill="#0A84FF"/>
+      <text x="400" y="205" fill="#fff" font-size="14" font-weight="800" text-anchor="middle" text-decoration="underline">Rescate FCI</text>
+      <text x="305" y="232" fill="#fff" font-size="11" text-anchor="start">• Boleto de Suscripción</text>
+      <text x="315" y="248" fill="#fff" font-size="11" text-anchor="start">/ Rescate FCI.</text>
+      <text x="305" y="268" fill="#fff" font-size="11" text-anchor="start">• Comprobante</text>
+      <text x="315" y="284" fill="#fff" font-size="11" text-anchor="start">Transferencia Bco Valores.</text>
+
+      <!-- Curved arrow ¿Pagamos proveedores? → Cuenta Corriente (No, 0,6% impuesto) -->
+      <path d="M 290 358 C 200 280, 200 170, 316 88" fill="none" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="252" y="348" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="600" text-anchor="middle">No</text>
+      <text x="190" y="220" fill="#FF453A" font-size="10" font-weight="500" font-style="italic" text-anchor="middle" text-decoration="line-through" transform="rotate(-90, 190, 220)">"0,6% impuesto"</text>
+
+      <!-- Arrow Rescate ↓ Comitente -->
+      <line x1="400" y1="300" x2="470" y2="360" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+
+      <!-- ═══ TIER 3: Cheques ← ¿Pagamos? ← Comitente → Inversiones ═══ -->
+
+      <!-- Comitente ¿Se invierte? (oval) -->
+      <ellipse cx="525" cy="395" rx="85" ry="40" fill="#0D0D0F" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+      <text x="525" y="388" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Comitente</text>
+      <text x="525" y="408" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">¿Se invierte?</text>
+
+      <!-- Arrow Comitente → Inversiones (Si) -->
+      <line x1="610" y1="395" x2="695" y2="395" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="652" y="386" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="600" text-anchor="middle">Si</text>
+
+      <!-- Inversiones list -->
+      <rect x="700" y="345" width="240" height="100" rx="10" fill="#242426" stroke="rgba(10,132,255,0.35)" stroke-width="1"/>
+      <text x="715" y="370" fill="#fff" font-size="12" font-weight="600" text-anchor="start">• Caución</text>
+      <text x="715" y="388" fill="#fff" font-size="12" font-weight="600" text-anchor="start">• MEP</text>
+      <text x="715" y="406" fill="#fff" font-size="12" font-weight="600" text-anchor="start">• ONs</text>
+      <text x="715" y="424" fill="#fff" font-size="12" font-weight="600" text-anchor="start">• Bonos / Acciones</text>
+
+      <!-- Venta loop: Inversiones → Suscribe FCI -->
+      <polyline points="940,395 985,395 985,240 940,240" fill="none" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="1000" y="320" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="600" text-anchor="start">Venta</text>
+
+      <!-- Arrow Comitente → ¿Pagamos prov? (No) -->
+      <line x1="440" y1="395" x2="402" y2="395" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="421" y="386" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="600" text-anchor="middle">No</text>
+
+      <!-- ¿Pagamos proveedores? oval -->
+      <ellipse cx="320" cy="395" rx="80" ry="40" fill="#0D0D0F" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+      <text x="320" y="388" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">¿Pagamos</text>
+      <text x="320" y="408" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">proveedores?</text>
+
+      <!-- Arrow ¿Pagamos? → Cheques (Si) -->
+      <line x1="240" y1="395" x2="205" y2="395" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="222" y="386" fill="rgba(255,255,255,0.7)" font-size="11" font-weight="600" text-anchor="middle">Si</text>
+
+      <!-- Hasta 2 cheques o e-cheq diarios -->
+      <rect x="20" y="345" width="180" height="100" rx="14" fill="#0A84FF"/>
+      <text x="110" y="370" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">Hasta 2 cheques o</text>
+      <text x="110" y="388" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">e-cheq diarios</text>
+      <text x="110" y="406" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">endosables</text>
+
+      <!-- Arrow Cheques → Clientes (curva en codo con 0,6% impuesto) -->
+      <path d="M 110 445 Q 110 510 175 510" fill="none" stroke="#0A84FF" stroke-width="2" marker-end="url(#arrB)"/>
+      <text x="138" y="538" fill="#FF453A" font-size="10" font-weight="500" font-style="italic" text-anchor="middle" text-decoration="line-through">"0,6% impuesto"</text>
+
+      <!-- Clientes primer endoso a proveedores (caja azul redondeada, mismo estilo que Hasta 2 cheques) -->
+      <rect x="185" y="475" width="180" height="72" rx="14" fill="#0A84FF"/>
+      <text x="275" y="500" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">Clientes primer</text>
+      <text x="275" y="518" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">endoso a</text>
+      <text x="275" y="536" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">proveedores</text>
+
+    </svg>
+  </div>
+
+  <div class="legal">Dracma Investments · Confidencial</div>
+  <div class="s-num">04 / 26</div>
+</div>
+
+<!-- ══════════════════════════════════════════
      SLIDE 4 — ¿QUÉ ES UN FCI?
 ══════════════════════════════════════════ -->
 <div class="slide">
